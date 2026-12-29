@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi there, I'm Santhosh 👋
 
-<!--
-**Santhosh-sk-87/Santhosh-sk-87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SOC Analyst L1 Aspirant | Cybersecurity & Networking Learner | Kali Linux Lab Builder
 
-Here are some ideas to get you started:
+- 🛡️ Currently building hands-on cybersecurity & networking fundamentals (TCP, IP, UDP, NAT)
+- 🐧 Running Kali Linux VMs & practicing lab workflows
+- 📡 Learning log analysis, threat awareness & defensive security
+- 🌐 Portfolio: https://santhosh-sk-87.github.io/Santhosh-kumar-A/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Focus Areas
+- Networking & Packet Analysis
+- Linux CLI & Virtualization
+- Incident Response Basics
+- 
