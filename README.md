@@ -1,4 +1,4 @@
-### Hi there, I'm Santhosh 👋
+### Hi Hello I'm Santhosh Kumar A
 
 SOC Analyst L1 Aspirant | Cybersecurity & Networking Learner | Kali Linux Lab Builder
 
